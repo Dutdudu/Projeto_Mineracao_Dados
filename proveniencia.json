@@ -1,0 +1,46 @@
+{
+  "gerado_em_utc": "2026-11-26T13:26:36.469592+00:00",
+  "fonte": "IBGE, Pesquisa Nacional de Saúde 2019",
+  "periodo_coleta": "agosto de 2019 a março de 2020",
+  "referencia_vacinacao": "12 meses anteriores à entrevista",
+  "versoes": {
+    "Python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "xlrd": "2.0.2",
+    "scipy": "1.16.3"
+  },
+  "entradas": [
+    {
+      "arquivo": "PNS_2019_20220525.zip",
+      "url": "https://ftp.ibge.gov.br/PNS/2019/Microdados/Dados/PNS_2019_20220525.zip",
+      "sha256": "a789f6b0cbf6057111939fb3d1fe62ad1d5e848ba9c1f7860d7b44daa4be6057",
+      "bytes": 29512476
+    },
+    {
+      "arquivo": "Dicionario_e_input_20220530.zip",
+      "url": "https://ftp.ibge.gov.br/PNS/2019/Microdados/Documentacao/Dicionario_e_input_20220530.zip",
+      "sha256": "bcfed57f8835c07cac38b7343950a500759692974359e007e43217904a2f78da",
+      "bytes": 172422
+    }
+  ],
+  "saidas": [
+    {
+      "arquivo": "base_final_caes_gatos.csv",
+      "sha256": "2797d777ee8f83663e670a942589621890b11037397e83fd699e3a9988ad1e87",
+      "bytes": 1924957
+    },
+    {
+      "arquivo": "base_domiciliar_pns2019.csv",
+      "sha256": "0973aba111643640dc997bcb6fba439164ca8512b3ec31b1da894ce36bb52f08",
+      "bytes": 11486231
+    }
+  ],
+  "formato": {
+    "codificacao": "UTF-8",
+    "separador": ",",
+    "decimal": ".",
+    "ausente": "campo vazio",
+    "cabecalho": true
+  }
+}

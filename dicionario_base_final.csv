@@ -1,0 +1,32 @@
+variavel,tipo,origem,descricao,dominio,ausentes_final
+id_domicilio,texto,V0001_V0024_UPA_PNS_V0006_PNS,"Chave da casa, válida somente nesta edição","Chave da casa, válida somente nesta edição",0
+V0001,texto,V0001,Unidade da Federação,11=Rondônia; 12=Acre; 13=Amazonas; 14=Roraima; 15=Pará; 16=Amapá; 17=Tocantins; 21=Maranhão; 22=Piauí; 23=Ceará; 24=Rio Grande do Norte; 25=Paraíba; 26=Pernambuco; 27=Alagoas; 28=Sergipe; 29=Bahia; 31=Minas Gerais; 32=Espírito Santo; 33=Rio de Janeiro; 35=São Paulo; 41=Paraná; 42=Santa Catarina; 43=Rio Grande do Sul; 50=Mato Grosso do Sul; 51=Mato Grosso; 52=Goiás; 53=Distrito Federal,0
+V0024,texto,V0024,Estrato,,0
+UPA_PNS,texto,UPA_PNS,UPA,,0
+V0006_PNS,texto,V0006_PNS,Número de ordem do domicílio na PNS,,0
+V0020,inteiro/código,V0020,Ano de referência,,0
+V0022,inteiro/código,V0022,Total de moradores,01 a 30=Pessoas; branco=Não aplicável,0
+V0026,inteiro/código,V0026,Tipo de situação censitária,1=Urbano; 2=Rural,0
+A02306,inteiro/código,A02306,Quantos destes animais são cachorros,00 a 98=Cachorros; 99=Ignorado; branco=Não aplicável,0
+A02305,inteiro/código,A02305,Quantos destes animais são gatos,00 a 98=Gatos; 99=Ignorado; branco=Não aplicável,0
+A02402,inteiro/código,A02402,"Nos últimos 12 meses , quantos cachorros foram vacinados contra raiva?",00 a 98=Cachorros vacinados; 99=Ignorado; branco=Não aplicável,0
+A02401,inteiro/código,A02401,"Nos últimos 12 meses, quantos gatos foram vacinados contra raiva?",00 a 98=Gatos vacinados; 99=Ignorado; branco=Não aplicável,0
+V00281,decimal,V00281,Peso do domicílio e dos moradores com calibração,5 dígitos e 8 casas decimais=Peso do domicílio e dos moradores com correção de não entrevista com calibração pela projeção de população - Usado no cálculo de indicadores de domicílio e moradores,0
+VDF003,inteiro/código,VDF003,"Rendimento domiciliar per capita (exclusive o rendimento das pessoas cuja condição na unidade domiciliar era pensionista, empregado doméstico ou parente do empregado doméstico)",00000000 a 99999999=Reais; branco=Não aplicável,0
+VDF004,inteiro/código,VDF004,"Faixa de rendimento domiciliar per capita (exclusive o rendimento das pessoas cuja condição na unidade domiciliar era pensionista, empregado doméstico ou parente do empregado doméstico)",1=Até ¼ salário mínimo; 2=Mais de ¼ até ½ salário mínimo; 3=Mais de ½ até 1 salário mínimo; 4=Mais de 1 até 2 salários mínimos; 5=Mais de 2 até 3 salários mínimos; 6=Mais de 3 até 5 salários mínimos; 7=Mais de 5 salários mínimos; branco=Não aplicável,0
+C006_resp,inteiro/código,C006,"Sexo; da pessoa responsável (C004=01), que pode diferir do tutor dos animais",1=Homem; 2=Mulher; branco=Não aplicável,0
+C008_resp,inteiro/código,C008,"Idade do morador na data de referência; da pessoa responsável (C004=01), que pode diferir do tutor dos animais",000 a 130=Idade (em anos); branco=Não aplicável,0
+C009_resp,inteiro/código,C009,"Cor ou raça; da pessoa responsável (C004=01), que pode diferir do tutor dos animais",1=Branca; 2=Preta; 3=Amarela; 4=Parda; 5=Indígena; 9=Ignorado; branco=Não aplicável,0
+VDD004A_resp,inteiro/código,VDD004A,"Nível de instrução mais elevado alcançado (pessoas de 5 anos ou mais de idade) padronizado para o Ensino Fundamental -  SISTEMA DE 9 ANOS; da pessoa responsável (C004=01), que pode diferir do tutor dos animais",1=Sem instrução; 2=Fundamental incompleto ou equivalente; 3=Fundamental completo ou equivalente; 4=Médio incompleto ou equivalente; 5=Médio completo ou equivalente; 6=Superior incompleto ou equivalente; 7=Superior completo; branco=Não aplicável,0
+regiao,categórica,Primeiro dígito da UF,"Norte, Nordeste, Sudeste, Sul, Centro-Oeste","Norte, Nordeste, Sudeste, Sul, Centro-Oeste",0
+n_caes,inteiro,A02306; 99 convertido em ausente,n caes,0 a 98; branco=ausente/não aplicável,0
+n_gatos,inteiro,A02305; 99 convertido em ausente,n gatos,0 a 98; branco=ausente/não aplicável,0
+n_caes_vacinados,inteiro,A02402; 99 convertido em ausente,n caes vacinados,0 a 98; branco=ausente/não aplicável,0
+n_gatos_vacinados,inteiro,A02401; 99 convertido em ausente,n gatos vacinados,0 a 98; branco=ausente/não aplicável,0
+dominio_ambas,binária,n_caes > 0 e n_gatos > 0,1=tem ambas; 0=não satisfaz o recorte,1=tem ambas; 0=não satisfaz o recorte,0
+elegivel,binária,"Ambas, vacinação conhecida e consistente e peso positivo",1=incluído na base final; 0=fora,1=incluído na base final; 0=fora,0
+caes_completos,binária,"n_caes_vacinados == n_caes, somente elegíveis",1=completa; 0=incompleta; branco=fora do domínio,1=completa; 0=incompleta; branco=fora do domínio,0
+gatos_completos,binária,"n_gatos_vacinados == n_gatos, somente elegíveis",1=completa; 0=incompleta; branco=fora do domínio,1=completa; 0=incompleta; branco=fora do domínio,0
+padrao_vacinal,categórica,Cruzamento de caes_completos e gatos_completos,ambas_completas; so_caes_completos; so_gatos_completos; ambas_incompletas,ambas_completas; so_caes_completos; so_gatos_completos; ambas_incompletas,0
+discordancia,binária,caes_completos != gatos_completos,1=uma espécie completa; 0=mesma situação; branco=fora do domínio,1=uma espécie completa; 0=mesma situação; branco=fora do domínio,0
+um_cao_um_gato,binária,n_caes == 1 e n_gatos == 1,1=um cão e um gato; 0=outros,1=um cão e um gato; 0=outros,0

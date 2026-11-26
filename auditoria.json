@@ -1,0 +1,85 @@
+{
+  "registros_originais": 293726,
+  "registros_sem_entrevista": 14344,
+  "registros_moradores_entrevistados": 279382,
+  "domicilios_entrevistados": 94114,
+  "linhas_de_moradores_consolidadas": 185268,
+  "fora_do_recorte_sem_ambas_as_especies": 80578,
+  "com_ambas_as_especies": 13536,
+  "resposta_vacinal_ausente_dentro_do_recorte": 0,
+  "vacinados_acima_do_total_dentro_do_recorte": 0,
+  "peso_invalido_dentro_do_recorte": 0,
+  "elegiveis": 13536,
+  "variaveis_base_final": 31,
+  "casas_um_cao_um_gato": 3769,
+  "ausencias_campos_animais_base_domiciliar": {
+    "A02306": {
+      "branco": 38254,
+      "ignorado_99": 0
+    },
+    "A02305": {
+      "branco": 38254,
+      "ignorado_99": 0
+    },
+    "A02402": {
+      "branco": 49099,
+      "ignorado_99": 0
+    },
+    "A02401": {
+      "branco": 72896,
+      "ignorado_99": 0
+    }
+  },
+  "conflitos_informacoes_domiciliares": {
+    "V0020": 0,
+    "V0022": 0,
+    "V0026": 0,
+    "A02201": 0,
+    "A02306": 0,
+    "A02305": 0,
+    "A02402": 0,
+    "A02401": 0,
+    "V00281": 0
+  },
+  "ausentes_base_final": {
+    "id_domicilio": 0,
+    "V0001": 0,
+    "V0024": 0,
+    "UPA_PNS": 0,
+    "V0006_PNS": 0,
+    "V0020": 0,
+    "V0022": 0,
+    "V0026": 0,
+    "A02306": 0,
+    "A02305": 0,
+    "A02402": 0,
+    "A02401": 0,
+    "V00281": 0,
+    "VDF003": 0,
+    "VDF004": 0,
+    "C006_resp": 0,
+    "C008_resp": 0,
+    "C009_resp": 0,
+    "VDD004A_resp": 0,
+    "regiao": 0,
+    "n_caes": 0,
+    "n_gatos": 0,
+    "n_caes_vacinados": 0,
+    "n_gatos_vacinados": 0,
+    "dominio_ambas": 0,
+    "elegivel": 0,
+    "caes_completos": 0,
+    "gatos_completos": 0,
+    "padrao_vacinal": 0,
+    "discordancia": 0,
+    "um_cao_um_gato": 0
+  },
+  "classes": {
+    "ambas_completas": 7069,
+    "so_caes_completos": 2213,
+    "so_gatos_completos": 668,
+    "ambas_incompletas": 3586
+  },
+  "UPAs_base_completa": 8028,
+  "estratos_base_completa": 574
+}
